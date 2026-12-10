@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/leticiavitoriadev/leticiavitoriadev/main/banner-tech.jpg" width="100%" />
+  <img src="https://raw.githubusercontent.com/leticiavitoriadev/leticiavitoriadev/main/banner.jpg" width="100%" />
 
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1200&color=39FF14&center=true&vCenter=true&width=650&lines=%3E+hello+world%2C+I'm+Let%C3%ADcia+Souza_;%3E+engineering+student_;%3E+hardware+%2B+software+%2B+creativity_" />
@@ -63,8 +63,8 @@ I move between **hardware and software**: from digital circuits on FPGA and micr
 ### `> git log --stats`
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=leticiavitoriadev&show_icons=true&hide_border=true&bg_color=0d1117&title_color=39ff14&icon_color=a855f7&text_color=c9d1d9" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=leticiavitoriadev&layout=compact&hide_border=true&bg_color=0d1117&title_color=39ff14&text_color=c9d1d9" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=leticiavitoriadev&show_icons=true&hide_border=true&bg_color=0d1117&title_color=39ff14&icon_color=a855f7&text_color=c9d1d9" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs?username=leticiavitoriadev&layout=compact&hide_border=true&bg_color=0d1117&title_color=39ff14&text_color=c9d1d9" />
 </div>
 
 ### `> contact`
