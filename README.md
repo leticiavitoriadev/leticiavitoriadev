@@ -1,8 +1,12 @@
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1200&color=39FF14&center=true&vCenter=true&width=650&lines=%3E+hello+world%2C+I'm+Let%C3%ADcia+Souza_;%3E+engineering+student_;%3E+hardware+%2B+software+%2B+creativity_" />
-  </a>
+<div align="center">
+  <br>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=40&duration=3000&pause=1000&color=39FF14&center=true&vCenter=true&width=800&height=70&lines=Hi%2C+I'm+Let%C3%ADcia+Souza_;Engineering+Student_;Hardware+%2B+Software+%2B+Creativity_" /></a>
 
+  <code>FPGA</code> · <code>Python</code> · <code>Java</code> · <code>Computer Vision</code> · <code>AI Agents</code>
+
+  <br><br>
   <img src="https://komarev.com/ghpvc/?username=leticiavitoriadev&color=a855f7&style=flat-square&label=profile+views" />
+  <br><br>
 </div>
 
 ### `> whoami`
