@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/leticiavitoriadev/leticiavitoriadev/main/bannerone.jpg" width="100%" />
+  <img src="bannerone.jpg" width="100%" />
 
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1200&color=39FF14&center=true&vCenter=true&width=650&lines=%3E+hello+world%2C+I'm+Let%C3%ADcia+Souza_;%3E+engineering+student_;%3E+hardware+%2B+software+%2B+creativity_" />
@@ -47,4 +47,29 @@ I move between **hardware and software**: from digital circuits on FPGA and micr
 ![Multi-Agent Systems](https://img.shields.io/badge/Multi--Agent_Systems-0d1117?style=for-the-badge)
 ![Software Testing](https://img.shields.io/badge/Software_Testing-0d1117?style=for-the-badge)
 ![Git](https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=a855f7)
-![GitHub](https://img.shields.io/badge/GitHub-0d1117?style=for-the-
+![GitHub](https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=a855f7)
+
+### `> featured_projects`
+
+| Project | What it is | Stack |
+|---|---|---|
+| [**SistemasMultiagentes**](https://github.com/leticiavitoriadev/SistemasMultiagentes) | Intelligent assistant for organizing and practicing academic studies | Python |
+| [**Electronic_Lock_FPGA_**](https://github.com/leticiavitoriadev/Electronic_Lock_FPGA_) | Electronic lock implemented on FPGA | SystemVerilog |
+| [**Verificação Funcional de Sistemas Digitais**](https://github.com/leticiavitoriadev/Verifica-o_Funcional_Sistemas_Digitais) | Activities, testbenches and simulations for digital systems verification | HDL · testbenches |
+| [**Vision_Computer**](https://github.com/leticiavitoriadev/Vision_Computer) | Computer vision studies | Computer vision |
+| [**Metodos_Numericos**](https://github.com/leticiavitoriadev/Metodos_Numericos) | Numerical methods coursework | Jupyter |
+| [**Microcontroladores e Microprocessadores**](https://github.com/leticiavitoriadev/Microcontroladores-e-Microprocessadores) | Microcontroller and microprocessor projects | Embedded |
+
+### `> git log --stats`
+
+<div align="center">
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=leticiavitoriadev&show_icons=true&hide_border=true&bg_color=0d1117&title_color=39ff14&icon_color=a855f7&text_color=c9d1d9" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs?username=leticiavitoriadev&layout=compact&hide_border=true&bg_color=0d1117&title_color=39ff14&text_color=c9d1d9" />
+</div>
+
+### `> contact`
+
+<p align="left">
+  <a href="mailto:leticiavitoria.dev@gmail.com"><img src="https://img.shields.io/badge/Gmail-0d1117?style=for-the-badge&logo=gmail&logoColor=39FF14" /></a>
+  <a href="https://br.linkedin.com/in/leticiavitoriadev"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=39FF14" /></a>
+</p>
